@@ -2,14 +2,17 @@
 
 Full-stack engineer with 8+ years shipping production web and mobile products in fintech, open banking and betting. Based in Portugal. I build end to end: API, mobile, web, and the boring parts that make them work in production.
 
-## What I'm building: Otterbond
+## What I'm building: Politicando
 
-[Otterbond](https://otterbond.app) is a budget and savings app built for two people, aimed at Portugal first. The headline feature is a single daily number: what you can spend today until payday, after bills and savings are covered.
+[Politicando](https://www.politicando.pt) is a neutral, open-data site about Portuguese politics. It reads the news from dozens of outlets, links each article to the parties, deputies and proposals it mentions, and puts it next to what actually happened: how each party voted, what's on the agenda, what the President signed, election results since 1975, the State Budget and public contracts. The goal is to be fair to every voter: show the record, never take sides.
 
-- **Stack:** TypeScript end to end. Node.js + GraphQL + Prisma + PostgreSQL API, Expo/React Native mobile app, Astro landing site with a web client, Stripe billing on the web only.
-- **Things I'm proud of:** a payday-cycle model that makes the daily number correct for people paid on the 25th, a rules-based insights engine (bill price changes, missing salary, duplicate charges) with a stored lifecycle, month locking with an end-of-month "wrap", and free/paid gating designed so the free tier stays useful.
-- **Also on the site:** 18 free calculators for Portugal (net salary, recibos verdes, IRS, IMT, unemployment benefit, pension gap, FIRE), each sharing its calculation module with the app.
-- Android on Google Play, iOS in review, web live.
+- **Stack:** TypeScript end to end. Fastify + Zod + Drizzle + PostgreSQL API, Next.js + TanStack Query frontend, Claude for summaries and matching.
+- **Things I'm proud of:**
+  - a news pipeline that groups articles from many outlets into stories and detects breaking ones as they happen;
+  - imports from the parliament's open data (deputies, initiatives and votes back to the first legislature), the President's agenda, CNE election results and BASE public contracts;
+  - a public JSON API with OpenAPI docs.
+- **Studio:** an internal tool that runs the daily editorial routine on its own. It writes a 5-minute morning podcast with an AI voice, social posts, carousels and reel scripts from the previous day's news and votes, schedules them, and tracks what actually brings visits.
+- Code: [backend](https://github.com/relense/politicando-backEnd) · [frontend](https://github.com/relense/politicando-frontEnd)
 
 ## Systems programming
 
@@ -21,11 +24,12 @@ I'm working through systems fundamentals from scratch, on the side, because I wa
 ## Day to day
 
 - **Frontend:** React, Next.js, React Native (Expo), TypeScript, TanStack Query, Tailwind
-- **Backend:** Node.js, GraphQL, REST, Prisma, PostgreSQL, MongoDB
+- **Backend:** Node.js, Fastify, GraphQL, REST, Prisma, Drizzle, PostgreSQL, MongoDB
 - **Infra & tooling:** Docker, AWS, Azure, GitHub Actions, Jenkins
 
 ## Other projects
 
+- 🦦 [**Otterbond**](https://otterbond.app): a budget and savings app for couples in Portugal, built around one daily number: what you can spend today until payday. Live on web and Android; I maintain it but no longer develop it full time. Node.js + GraphQL + Prisma API, Expo app, Astro site with 18 free calculators for Portugal (net salary, IRS, IMT, recibos verdes…).
 - [**graphql-blog-api**](https://github.com/relense/graphql-blog-api): nested resolvers, DataLoader batching, query complexity limits.
 - [**Influencer Markt**](https://github.com/relense/influencer-markt): brands ↔ influencers platform (Next.js, tRPC, Prisma, MySQL).
 - **Cold Outreach Companion**: AI-assisted outreach tool ([UI](https://github.com/relense/companion-ui) · [API](https://github.com/relense/companion-api)).
@@ -34,4 +38,4 @@ I'm working through systems fundamentals from scratch, on the side, because I wa
 
 - 📫 miguelmofurtado@gmail.com
 - 💼 [LinkedIn](https://linkedin.com/in/miguelmofurtado)
-- 🦦 [otterbond.app](https://otterbond.app)
+- 🗳️ [politicando.pt](https://www.politicando.pt)
